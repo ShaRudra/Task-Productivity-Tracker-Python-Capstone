@@ -1,0 +1,15 @@
+test_add_and_persist ... ok
+test_complete ... ok
+test_delete ... ok
+test_empty_analysis ... ok
+test_invalid_category ... ok
+test_invalid_date ... ok
+test_invalid_title ... ok
+test_missing_id ... ok
+test_search_case_insensitive ... ok
+test_update ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests
+
+OK
