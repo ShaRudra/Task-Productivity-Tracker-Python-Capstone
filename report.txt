@@ -1,0 +1,25 @@
+TASK & PRODUCTIVITY TRACKER — PROJECT REPORT
+
+1. Problem and objective
+The application provides one place to plan and track tasks. It supports common task operations and summarises completion patterns to help users review their workload.
+
+2. System design
+A task contains: ID, title, category, priority, due date, status and creation timestamp. Categories are Study, Work, Personal, Health and Other. Priority levels are Low, Medium and High. Records are stored as a JSON list in tasks.json. The menu-driven application is implemented in main.py.
+
+3. Implementation
+The TaskStore class implements create, read, update, delete, search and completion operations. Validation checks required fields, non-empty titles, allowed categories/priorities/statuses and ISO dates. Writes use a temporary file followed by replacement to reduce the chance of partial writes. Pandas computes task counts and completion rate; Matplotlib generates status, category and priority charts.
+
+4. Analysis
+The included sample contains five tasks: two completed and three pending, for a 40.0% completion rate. On 9 December 2026, none of the pending sample tasks has a due date earlier than today, so the overdue count is zero. This metric is recalculated against the actual system date each time the program runs.
+
+5. Testing
+Automated tests cover adding and reloading records, update, delete, case-insensitive search, completion, blank titles, invalid categories, invalid dates, unknown task IDs and empty-data analysis. Run with: python -m unittest -v.
+
+6. Exception handling
+Invalid values and dates are caught and displayed as input/operation errors. Unknown IDs produce a controlled message. Storage and file-system errors are handled separately. Malformed JSON raises a clear storage validation error instead of silently discarding data.
+
+7. How to run
+Install Python 3.10+, run python -m pip install -r requirements.txt, then python main.py. Use menu option 7 to create the productivity summary, CSV and charts.
+
+8. Conclusion
+The delivered application combines task planning, JSON persistence, input validation, Pandas-based metrics, visualisation, testing and documentation as one coherent Python project.
