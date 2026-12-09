@@ -1,0 +1,26 @@
+SAMPLE EXECUTION TRACE (illustrative)
+$ python main.py
+TASK & PRODUCTIVITY TRACKER
+1 Add  2 Update  3 Delete  4 Search  5 Display
+6 Complete  7 Analyse  8 Exit
+Choose an option: 5
+ID   TITLE                      CATEGORY     PRIORITY  DUE          STATUS
+1    Complete Python assignment Study        High      2026-12-12   Completed
+2    Review lecture notes       Study        Medium    2026-12-13   Pending
+3    Prepare project report     Work         High      2026-12-15   Pending
+4    Go for a walk               Health       Low       2026-12-10   Completed
+5    Organise desk               Personal     Low       2026-12-09   Pending
+Choose an option: 7
+PRODUCTIVITY SUMMARY
+Total Tasks: 5
+Completed: 2
+Pending: 3
+Completion Rate: 40.0
+Overdue: Calculated against the actual run date
+Charts saved in: charts/
+Choose an option: 8
+Goodbye.
+
+INVALID INPUT TRACE
+Choose an option: 9
+Invalid menu choice. Enter a number from 1 to 8.
