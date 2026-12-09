@@ -1,0 +1,6 @@
+id,title,category,priority,due_date,status,created_at
+1,Complete Python assignment,Study,High,2026-12-12,Completed,2026-12-08T10:00:00
+2,Review lecture notes,Study,Medium,2026-12-13,Pending,2026-12-08T10:15:00
+3,Prepare project report,Work,High,2026-12-15,Pending,2026-12-08T11:00:00
+4,Go for a walk,Health,Low,2026-12-10,Completed,2026-12-08T12:00:00
+5,Organise desk,Personal,Low,2026-12-09,Pending,2026-12-08T13:00:00
