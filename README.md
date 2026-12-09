@@ -36,3 +36,6 @@ python -m unittest -v
 - `report.txt` and `Task_Productivity_Tracker_Report.pdf` — final report.
 
 See the PDF report for the five-phase assignment mapping, design, results, charts, tests, and demonstration evidence.
+
+### Chart evidence
+The repository includes three SVG chart previews in `charts/`. Running analysis from the application also generates PNG charts in the same directory.
