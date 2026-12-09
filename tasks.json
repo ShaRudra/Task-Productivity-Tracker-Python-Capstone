@@ -1,0 +1,7 @@
+[
+  {"id":1,"title":"Complete Python assignment","category":"Study","priority":"High","due_date":"2026-12-12","status":"Completed","created_at":"2026-12-08T10:00:00"},
+  {"id":2,"title":"Review lecture notes","category":"Study","priority":"Medium","due_date":"2026-12-13","status":"Pending","created_at":"2026-12-08T10:15:00"},
+  {"id":3,"title":"Prepare project report","category":"Work","priority":"High","due_date":"2026-12-15","status":"Pending","created_at":"2026-12-08T11:00:00"},
+  {"id":4,"title":"Go for a walk","category":"Health","priority":"Low","due_date":"2026-12-10","status":"Completed","created_at":"2026-12-08T12:00:00"},
+  {"id":5,"title":"Organise desk","category":"Personal","priority":"Low","due_date":"2026-12-09","status":"Pending","created_at":"2026-12-08T13:00:00"}
+]
